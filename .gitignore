@@ -22,7 +22,7 @@ output.png
 .vscode/*
 flightplans/*
 model/*
-
+*.config.cjs
 models/*
 runs/*
 # C extensions
